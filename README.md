@@ -2,7 +2,7 @@
 
 <img src="./assets/header.png" alt="eovuna's Github 픽셀 아트 헤더" width="780">
 <br><br>
-<div align="left">&emsp;&emsp;&emsp;<img src="./assets/about_me.png" alt="ABOUT ME" height="28"></div>
+<div align="left">&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<img src="./assets/about_me.png" alt="ABOUT ME" height="28"></div>
 <table align="center">
 <tr>
 <td align="left">
@@ -22,9 +22,9 @@
 </tr>
 </table>
 <br>
-<div align="left">&emsp;&emsp;&emsp;<img src="./assets/skills.png" alt="SKILLS" height="28"></div>
+<div align="left">&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<img src="./assets/skills.png" alt="SKILLS" height="28"></div>
 <div align="left">
-<img src="./assets/face.png" width="48" height="1" align="left">
+<img src="./assets/face.png" width="112" height="0" align="left">
 <a href="https://github.com/eovuna"><img src="https://github-stats-extended.vercel.app/api/top-langs?username=eovuna&layout=compact&langs_count=10&hide=jupyter%20notebook&size_weight=0.5&count_weight=0.5" alt="Top Langs" width="376" align="left"></a>
 <table>
 <tr>
@@ -57,7 +57,7 @@
 <br clear="all">
 </div>
 <br>
-<div align="left">&emsp;&emsp;&emsp;<img src="./assets/activities.png" alt="ACTIVITIES" height="28"></div>
+<div align="left">&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<img src="./assets/activities.png" alt="ACTIVITIES" height="28"></div>
 <table align="center">
 <tr>
 <td align="left">
