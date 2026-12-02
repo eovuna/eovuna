@@ -3,23 +3,23 @@
 <img src="./assets/about_me.png" alt="ABOUT ME" height="22">
 <br><br>
 <img src="./assets/face.png" alt="픽셀 얼굴" width="134" align="left">
-&emsp;&emsp;&emsp;&emsp;**Name** &nbsp;Yoonha Jung<br>
-&emsp;&emsp;&emsp;&emsp;• **아이디어를 구체적인 결과물로 만드는 일에 보람을 느낍니다.**<br>
-&emsp;&emsp;&emsp;&emsp;• **데이터로 현상을 이해하고, 실행 방향으로 연결하는 과정에 흥미가 있습니다.**<br>
-&emsp;&emsp;&emsp;&emsp;• **다양한 의견을 듣고 조율하며 협업하는 것을 중요하게 생각합니다.**<br>
+&emsp;&emsp;&emsp;&emsp;<b>Name</b> &nbsp;Yoonha Jung<br>
+&emsp;&emsp;&emsp;&emsp;• <b>아이디어를 구체적인 결과물로 만드는 일에 보람을 느낍니다.</b><br>
+&emsp;&emsp;&emsp;&emsp;• <b>데이터로 현상을 이해하고, 실행 방향으로 연결하는 과정에 흥미가 있습니다.</b><br>
+&emsp;&emsp;&emsp;&emsp;• <b>다양한 의견을 듣고 조율하며 협업하는 것을 중요하게 생각합니다.</b><br>
 <br><br>
-&emsp;&emsp;&emsp;&emsp;<img src="./assets/email.png" alt="이메일" width="32" align="middle">&nbsp;&nbsp;&nbsp;**[jyoonha0258@gmail.com](mailto:jyoonha0258@gmail.com)**<br>
+&emsp;&emsp;&emsp;&emsp;<img src="./assets/email.png" alt="이메일" width="32" align="middle">&nbsp;&nbsp;&nbsp;<a href="mailto:jyoonha0258@gmail.com"><b>jyoonha0258@gmail.com</b></a><br>
 <br>
-&emsp;&emsp;&emsp;&emsp;<img src="./assets/ig.png" alt="인스타그램" width="32" align="middle">&nbsp;&nbsp;&nbsp;**[@eov.una](https://instagram.com/eov.una)**<br>
+&emsp;&emsp;&emsp;&emsp;<img src="./assets/ig.png" alt="인스타그램" width="32" align="middle">&nbsp;&nbsp;&nbsp;<a href="https://instagram.com/eov.una"><b>@eov.una</b></a><br>
 <br><br><br><br>
 <img src="./assets/skills.png" alt="SKILLS" height="22">
 <br><br>
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=eovuna&langs_count=10&layout=compact&theme=dark)](https://github.com/eovuna)
+<a href="https://github.com/eovuna"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eovuna&langs_count=10&layout=compact&theme=dark" alt="Top Langs" width="100%"></a>
 
 <table width="100%">
 <tr>
-<td>
+<td width="100%">
 
 **DATA**<br>
 <img src="https://img.shields.io/badge/python-%233776AB.svg?&style=for-the-badge&logo=python&logoColor=white" />
@@ -52,7 +52,7 @@
 
 <table width="100%">
 <tr>
-<td>
+<td width="100%">
 
 **대구·경북 대학생 연합 사진동아리 .ZIP 운영 (2024.02 ~ 2025.08)**
 
