@@ -1,10 +1,10 @@
 <img src="./assets/header.png" alt="eovuna's Github 픽셀 아트 헤더" width="100%">
 <br><br>
 <img src="./assets/about_me.png" alt="ABOUT ME" height="22">
-<table>
+<table width="100%">
 <tr>
-<td>
-<img src="./assets/fill.png" width="100%"><br><br>
+<td width="100%">
+<img src="./assets/header.png" width="100%" height="1"><br><br>
 <img src="./assets/face.png" alt="픽셀 얼굴" width="134" align="left">
 &emsp;<b>Name</b> &nbsp;Yoonha Jung<br>
 &emsp;• <b>아이디어를 구체적인 결과물로 만드는 일에 보람을 느낍니다.</b><br>
@@ -12,17 +12,17 @@
 &emsp;• <b>다양한 의견을 듣고 조율하며 협업하는 것을 중요하게 생각합니다.</b><br>
 &emsp;<a href="mailto:jyoonha0258@gmail.com"><img src="./assets/email.png" alt="이메일" width="32"></a>&nbsp;&nbsp;&nbsp;<b>jyoonha0258@gmail.com</b><br>
 &emsp;<a href="https://instagram.com/eov.una"><img src="./assets/ig.png" alt="인스타그램" width="32"></a>&nbsp;&nbsp;&nbsp;<b>@eov.una</b><br>
-<img src="./assets/fill.png" width="100%"><br><br>
+<img src="./assets/header.png" width="100%" height="1"><br><br>
 </td>
 </tr>
 </table>
 <br>
 <img src="./assets/skills.png" alt="SKILLS" height="22">
 <a href="https://github.com/eovuna"><img src="https://github-stats-extended.vercel.app/api/top-langs?username=eovuna&layout=compact&langs_count=10&hide=jupyter%20notebook&size_weight=0.5&count_weight=0.5" alt="Top Langs" width="50%"></a>
-<table>
+<table width="100%">
 <tr>
-<td>
-<img src="./assets/fill.png" width="100%"><br><br>
+<td width="100%">
+<img src="./assets/header.png" width="100%" height="1"><br><br>
 <b>DATA</b><br>
 <img src="https://img.shields.io/badge/python-%233776AB.svg?&style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/microsoft%20excel-%23217346.svg?&style=for-the-badge&logo=microsoft%20excel&logoColor=white" />
@@ -41,23 +41,23 @@
 <img src="https://img.shields.io/badge/kling%20ai-%23000000.svg?&style=for-the-badge&logoColor=white" />
 <img src="https://img.shields.io/badge/google%20flow-%234285F4.svg?&style=for-the-badge&logo=google&logoColor=white" />
 <img src="https://img.shields.io/badge/higgsfield.ai-%23000000.svg?&style=for-the-badge&logoColor=white" /><br>
-<img src="./assets/fill.png" width="100%"><br><br>
+<img src="./assets/header.png" width="100%" height="1"><br><br>
 </td>
 </tr>
 </table>
 <br>
 <img src="./assets/activities.png" alt="ACTIVITIES" height="22">
-<table>
+<table width="100%">
 <tr>
-<td>
-<img src="./assets/fill.png" width="100%"><br><br>
+<td width="100%">
+<img src="./assets/header.png" width="100%" height="1"><br><br>
 <b>대구·경북 대학생 연합 사진동아리 .ZIP 운영 (2024.02 ~ 2025.08)</b><br><br>
 <b>ROLE</b> &nbsp;<b>회장</b><br><br>
 <b>Responsibilities</b><br>
 &emsp;• <b>학기별 운영 방향 설정과 전체 일정 관리, 운영진 역할 조율</b><br>
 &emsp;• <b>신입회원 OT, 사진·보정 교육, 정기출사·단체출사, MT, 사진전 등 기획 및 진행</b><br>
 &emsp;• <b>학기별 활동 결산 및 운영 기록 정리</b><br>
-<img src="./assets/fill.png" width="100%"><br><br>
+<img src="./assets/header.png" width="100%" height="1"><br><br>
 </td>
 </tr>
 </table>
