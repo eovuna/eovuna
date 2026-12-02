@@ -4,7 +4,7 @@
 <table>
 <tr>
 <td>
-<img src="./assets/header.png" width="750" height="0"><br><br>
+<img src="./assets/header.png" width="500" height="0"><br><br>
 <img src="./assets/face.png" alt="픽셀 얼굴" width="134" align="left">
 &emsp;<b>Name</b> &nbsp;Yoonha Jung<br>
 &emsp;• <b>아이디어를 구체적인 결과물로 만드는 일에 보람을 느낍니다.</b><br>
@@ -12,7 +12,7 @@
 &emsp;• <b>다양한 의견을 듣고 조율하며 협업하는 것을 중요하게 생각합니다.</b><br>
 &emsp;<a href="mailto:jyoonha0258@gmail.com"><img src="./assets/email.png" alt="이메일" width="32"></a>&nbsp;&nbsp;&nbsp;<b>jyoonha0258@gmail.com</b><br>
 &emsp;<a href="https://instagram.com/eov.una"><img src="./assets/ig.png" alt="인스타그램" width="32"></a>&nbsp;&nbsp;&nbsp;<b>@eov.una</b><br>
-<img src="./assets/header.png" width="750" height="0"><br><br>
+<img src="./assets/header.png" width="500" height="0"><br><br>
 </td>
 </tr>
 </table>
@@ -52,14 +52,14 @@
 <table>
 <tr>
 <td>
-<img src="./assets/header.png" width="750" height="0"><br><br>
+<img src="./assets/header.png" width="500" height="0"><br><br>
 <b>대구·경북 대학생 연합 사진동아리 .ZIP 운영 (2024.02 ~ 2025.08)</b><br><br>
 <b>ROLE</b> &nbsp;<b>회장</b><br><br>
 <b>Responsibilities</b><br>
 &emsp;• <b>학기별 운영 방향 설정과 전체 일정 관리, 운영진 역할 조율</b><br>
 &emsp;• <b>신입회원 OT, 사진·보정 교육, 정기출사·단체출사, MT, 사진전 등 기획 및 진행</b><br>
 &emsp;• <b>학기별 활동 결산 및 운영 기록 정리</b><br>
-<img src="./assets/header.png" width="750" height="0"><br><br>
+<img src="./assets/header.png" width="500" height="0"><br><br>
 </td>
 </tr>
 </table>
