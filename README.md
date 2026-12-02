@@ -1,30 +1,23 @@
 <img src="./assets/header.png" alt="eovuna's Github 픽셀 아트 헤더" width="100%">
-
+<br><br><br><br><br><br>
 <img src="./assets/about_me.png" alt="ABOUT ME" height="22">
-
-<img src="./assets/face.png" alt="픽셀 얼굴" width="168" align="left" hspace="20">
-
-**Name** &nbsp;Yoonha Jung
-
-- **아이디어를 구체적인 결과물로 만드는 일에 보람을 느낍니다.**
-- **데이터로 현상을 이해하고, 실행 방향으로 연결하는 과정에 흥미가 있습니다.**
-- **다양한 의견을 듣고 조율하며 협업하는 것을 중요하게 생각합니다.**
-
-<img src="./assets/email.png" alt="이메일" width="32">&nbsp;&nbsp;&nbsp;**[jyoonha0258@gmail.com](mailto:jyoonha0258@gmail.com)**<br>
-<img src="./assets/ig.png" alt="인스타그램" width="32">&nbsp;&nbsp;&nbsp;**[@eov.una](https://instagram.com/eov.una)**
-
+<br><br>
+<img src="./assets/face.png" alt="픽셀 얼굴" width="134" align="left">
+&emsp;&emsp;&emsp;&emsp;**Name** &nbsp;Yoonha Jung<br>
+&emsp;&emsp;&emsp;&emsp;• **아이디어를 구체적인 결과물로 만드는 일에 보람을 느낍니다.**<br>
+&emsp;&emsp;&emsp;&emsp;• **데이터로 현상을 이해하고, 실행 방향으로 연결하는 과정에 흥미가 있습니다.**<br>
+&emsp;&emsp;&emsp;&emsp;• **다양한 의견을 듣고 조율하며 협업하는 것을 중요하게 생각합니다.**<br>
+<br><br>
+&emsp;&emsp;&emsp;&emsp;<img src="./assets/email.png" alt="이메일" width="32" align="middle">&nbsp;&nbsp;&nbsp;**[jyoonha0258@gmail.com](mailto:jyoonha0258@gmail.com)**<br>
+<br>
+&emsp;&emsp;&emsp;&emsp;<img src="./assets/ig.png" alt="인스타그램" width="32" align="middle">&nbsp;&nbsp;&nbsp;**[@eov.una](https://instagram.com/eov.una)**<br>
+<br><br><br><br>
+<img src="./assets/skills.png" alt="SKILLS" height="22">
 <br><br>
 
-<img src="./assets/skills.png" alt="SKILLS" height="22">
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=eovuna&langs_count=10&layout=compact&theme=dark)](https://github.com/eovuna)
 
 <table width="100%">
-<tr>
-<td align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eovuna&layout=compact&langs_count=8&hide_title=false&bg_color=ffffff&title_color=0b1f55&text_color=0b1f55&border_color=0b1f55" alt="Most Used Languages" width="60%">
-
-</td>
-</tr>
 <tr>
 <td>
 
@@ -53,7 +46,9 @@
 </tr>
 </table>
 
+<br><br><br><br>
 <img src="./assets/activities.png" alt="ACTIVITIES" height="22">
+<br><br>
 
 <table width="100%">
 <tr>
