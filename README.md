@@ -1,6 +1,6 @@
 <img src="./assets/header.png" alt="eovuna's Github 픽셀 아트 헤더" width="780">
 <br><br>
-<img src="./assets/about_me.png" alt="ABOUT ME" height="22">
+<img src="./assets/about_me.png" alt="ABOUT ME" height="28">
 <table>
 <tr>
 <td>
@@ -19,8 +19,7 @@
 </tr>
 </table>
 <br>
-<img src="./assets/skills.png" alt="SKILLS" height="22">
-<br>
+<img src="./assets/skills.png" alt="SKILLS" height="28">
 <a href="https://github.com/eovuna"><img src="https://github-stats-extended.vercel.app/api/top-langs?username=eovuna&layout=compact&langs_count=10&hide=jupyter%20notebook&size_weight=0.5&count_weight=0.5" alt="Top Langs" width="376" align="left"></a>
 <table>
 <tr>
@@ -52,7 +51,7 @@
 </table>
 <br clear="all">
 <br>
-<img src="./assets/activities.png" alt="ACTIVITIES" height="22">
+<img src="./assets/activities.png" alt="ACTIVITIES" height="28">
 <table>
 <tr>
 <td>
