@@ -1,11 +1,9 @@
-<div align="center">
-
 <img src="./assets/header.png" alt="eovuna's Github 픽셀 아트 헤더" width="780">
 <br><br>
-<div align="left">&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<img src="./assets/about_me.png" alt="ABOUT ME" height="28"></div>
-<table align="center">
+<img src="./assets/about_me.png" alt="ABOUT ME" height="28">
+<table>
 <tr>
-<td align="left">
+<td>
 <img src="./assets/header.png" width="750" height="0"><br>
 <img src="./assets/face.png" alt="픽셀 얼굴" width="134" align="left">
 &emsp;<b>Name</b> &nbsp;Yoonha Jung<br>
@@ -17,18 +15,15 @@
 <a href="mailto:jyoonha0258@gmail.com"><img src="./assets/email.png" alt="이메일" width="30" height="30" align="absmiddle"></a>&nbsp;&nbsp;&nbsp;<b>jyoonha0258@gmail.com</b><br>
 <br>
 <a href="https://instagram.com/eov.una"><img src="./assets/ig.png" alt="인스타그램" width="30" height="30" align="absmiddle"></a>&nbsp;&nbsp;&nbsp;<b>@eov.una</b><br>
-<img src="./assets/header.png" width="750" height="0"><br>
 </td>
 </tr>
 </table>
 <br>
-<div align="left">&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<img src="./assets/skills.png" alt="SKILLS" height="28"></div>
-<div align="left">
-<img src="./assets/face.png" width="112" height="0" align="left">
+<img src="./assets/skills.png" alt="SKILLS" height="28">
 <a href="https://github.com/eovuna"><img src="https://github-stats-extended.vercel.app/api/top-langs?username=eovuna&layout=compact&langs_count=10&hide=jupyter%20notebook&size_weight=0.5&count_weight=0.5" alt="Top Langs" width="376" align="left"></a>
 <table>
 <tr>
-<td align="left">
+<td>
 <img src="./assets/header.png" width="346" height="0"><br>
 <b>DATA</b><br>
 <img src="https://img.shields.io/badge/python-%233776AB.svg?&style=for-the-badge&logo=python&logoColor=white" />
@@ -55,12 +50,11 @@
 </tr>
 </table>
 <br clear="all">
-</div>
 <br>
-<div align="left">&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<img src="./assets/activities.png" alt="ACTIVITIES" height="28"></div>
-<table align="center">
+<img src="./assets/activities.png" alt="ACTIVITIES" height="28">
+<table>
 <tr>
-<td align="left">
+<td>
 <img src="./assets/header.png" width="750" height="0"><br>
 <p><b>대구·경북 대학생 연합 사진동아리 .ZIP 운영</b> (2024.02 ~ 2025.08)</p>
 <p><b>ROLE</b> &nbsp;회장</p>
@@ -72,5 +66,3 @@
 </td>
 </tr>
 </table>
-
-</div>
