@@ -12,9 +12,9 @@
 &emsp;• 데이터로 현상을 이해하고, 실행 방향으로 연결하는 과정에 흥미가 있습니다.<br>
 &emsp;• 다양한 의견을 듣고 조율하며 협업하는 것을 중요하게 생각합니다.<br clear="all">
 <br>
-<a href="mailto:jyoonha0258@gmail.com"><img src="./assets/email.png" alt="이메일" height="28" align="absmiddle"></a>&nbsp;&nbsp;&nbsp;<b>jyoonha0258@gmail.com</b><br>
+<a href="mailto:jyoonha0258@gmail.com"><img src="./assets/email.png" alt="이메일" width="30" height="30" align="absmiddle"></a>&nbsp;&nbsp;&nbsp;<b>jyoonha0258@gmail.com</b><br>
 <br>
-<a href="https://instagram.com/eov.una"><img src="./assets/ig.png" alt="인스타그램" height="28" align="absmiddle"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>@eov.una</b><br>
+<a href="https://instagram.com/eov.una"><img src="./assets/ig.png" alt="인스타그램" width="30" height="30" align="absmiddle"></a>&nbsp;&nbsp;&nbsp;<b>@eov.una</b><br>
 <img src="./assets/header.png" width="750" height="0"><br>
 </td>
 </tr>
