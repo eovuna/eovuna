@@ -18,25 +18,25 @@
 </table>
 <br>
 <img src="./assets/skills.png" alt="SKILLS" height="22">
-<a href="https://github.com/eovuna"><img src="https://github-stats-extended.vercel.app/api/top-langs?username=eovuna&layout=compact&langs_count=10&hide=jupyter%20notebook&size_weight=0.5&count_weight=0.5" alt="Top Langs" width="50%"></a>
 <table width="100%">
 <tr>
 <td width="100%">
 <img src="./assets/header.png" width="2000" height="0"><br><br>
-<b>DATA</b><br>
-<img src="https://img.shields.io/badge/python-%233776AB.svg?&style=for-the-badge&logo=python&logoColor=white" />
+<a href="https://github.com/eovuna"><img src="https://github-stats-extended.vercel.app/api/top-langs?username=eovuna&layout=compact&langs_count=10&hide=jupyter%20notebook&size_weight=0.5&count_weight=0.5" alt="Top Langs" width="45%" align="left"></a>
+&emsp;<b>DATA</b><br>
+&emsp;<img src="https://img.shields.io/badge/python-%233776AB.svg?&style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/microsoft%20excel-%23217346.svg?&style=for-the-badge&logo=microsoft%20excel&logoColor=white" />
 <img src="https://img.shields.io/badge/power%20bi-%23F2C811.svg?&style=for-the-badge&logo=power%20bi&logoColor=black" />
 <img src="https://img.shields.io/badge/tableau-%23E97627.svg?&style=for-the-badge&logo=tableau&logoColor=white" />
 <img src="https://img.shields.io/badge/mysql-%234479A1.svg?&style=for-the-badge&logo=mysql&logoColor=white" />
 <img src="https://img.shields.io/badge/oracle-%23F80000.svg?&style=for-the-badge&logo=oracle&logoColor=white" /><br>
-<b>TOOLS</b><br>
-<img src="https://img.shields.io/badge/vercel-%23000000.svg?&style=for-the-badge&logo=vercel&logoColor=white" />
+&emsp;<b>TOOLS</b><br>
+&emsp;<img src="https://img.shields.io/badge/vercel-%23000000.svg?&style=for-the-badge&logo=vercel&logoColor=white" />
 <img src="https://img.shields.io/badge/figma-%23F24E1E.svg?&style=for-the-badge&logo=figma&logoColor=white" />
 <img src="https://img.shields.io/badge/canva-%2300C4CC.svg?&style=for-the-badge&logo=canva&logoColor=white" />
 <img src="https://img.shields.io/badge/notion-%23000000.svg?&style=for-the-badge&logo=notion&logoColor=white" /><br>
-<b>AI</b><br>
-<img src="https://img.shields.io/badge/claude-%23D97757.svg?&style=for-the-badge&logoColor=white" />
+&emsp;<b>AI</b><br>
+&emsp;<img src="https://img.shields.io/badge/claude-%23D97757.svg?&style=for-the-badge&logoColor=white" />
 <img src="https://img.shields.io/badge/chatgpt-%23412991.svg?&style=for-the-badge&logo=openai&logoColor=white" />
 <img src="https://img.shields.io/badge/kling%20ai-%23000000.svg?&style=for-the-badge&logoColor=white" />
 <img src="https://img.shields.io/badge/google%20flow-%234285F4.svg?&style=for-the-badge&logo=google&logoColor=white" />
