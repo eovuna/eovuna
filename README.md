@@ -7,11 +7,13 @@
 <img src="./assets/header.png" width="750" height="0"><br>
 <img src="./assets/face.png" alt="픽셀 얼굴" width="134" align="left">
 &emsp;<b>Name</b> &nbsp;Yoonha Jung<br>
+<br>
 &emsp;• <b>아이디어를 구체적인 결과물로 만드는 일에 보람을 느낍니다.</b><br>
 &emsp;• <b>데이터로 현상을 이해하고, 실행 방향으로 연결하는 과정에 흥미가 있습니다.</b><br>
-&emsp;• <b>다양한 의견을 듣고 조율하며 협업하는 것을 중요하게 생각합니다.</b><br>
-&emsp;<a href="mailto:jyoonha0258@gmail.com"><img src="./assets/email.png" alt="이메일" width="32"></a>&nbsp;&nbsp;&nbsp;<b>jyoonha0258@gmail.com</b><br>
-&emsp;<a href="https://instagram.com/eov.una"><img src="./assets/ig.png" alt="인스타그램" width="32"></a>&nbsp;&nbsp;&nbsp;<b>@eov.una</b><br>
+&emsp;• <b>다양한 의견을 듣고 조율하며 협업하는 것을 중요하게 생각합니다.</b><br clear="all">
+<br>
+<a href="mailto:jyoonha0258@gmail.com"><img src="./assets/email.png" alt="이메일" width="32"></a>&nbsp;&nbsp;&nbsp;<b>jyoonha0258@gmail.com</b><br>
+<a href="https://instagram.com/eov.una"><img src="./assets/ig.png" alt="인스타그램" width="32"></a>&nbsp;&nbsp;&nbsp;<b>@eov.una</b><br>
 <img src="./assets/header.png" width="750" height="0"><br>
 </td>
 </tr>
@@ -19,11 +21,11 @@
 <br>
 <img src="./assets/skills.png" alt="SKILLS" height="22">
 <br>
-<a href="https://github.com/eovuna"><img src="https://github-stats-extended.vercel.app/api/top-langs?username=eovuna&layout=compact&langs_count=10&hide=jupyter%20notebook&size_weight=0.5&count_weight=0.5" alt="Top Langs" width="300" align="left"></a>
+<a href="https://github.com/eovuna"><img src="https://github-stats-extended.vercel.app/api/top-langs?username=eovuna&layout=compact&langs_count=10&hide=jupyter%20notebook&size_weight=0.5&count_weight=0.5" alt="Top Langs" width="376" align="left"></a>
 <table>
 <tr>
 <td>
-<img src="./assets/header.png" width="422" height="0"><br>
+<img src="./assets/header.png" width="346" height="0"><br>
 <b>DATA</b><br>
 <img src="https://img.shields.io/badge/python-%233776AB.svg?&style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/microsoft%20excel-%23217346.svg?&style=for-the-badge&logo=microsoft%20excel&logoColor=white" /><br>
@@ -31,11 +33,13 @@
 <img src="https://img.shields.io/badge/tableau-%23E97627.svg?&style=for-the-badge&logo=tableau&logoColor=white" />
 <img src="https://img.shields.io/badge/mysql-%234479A1.svg?&style=for-the-badge&logo=mysql&logoColor=white" /><br>
 <img src="https://img.shields.io/badge/oracle-%23F80000.svg?&style=for-the-badge&logo=oracle&logoColor=white" /><br>
+<br>
 <b>TOOLS</b><br>
 <img src="https://img.shields.io/badge/vercel-%23000000.svg?&style=for-the-badge&logo=vercel&logoColor=white" />
 <img src="https://img.shields.io/badge/figma-%23F24E1E.svg?&style=for-the-badge&logo=figma&logoColor=white" />
 <img src="https://img.shields.io/badge/canva-%2300C4CC.svg?&style=for-the-badge&logo=canva&logoColor=white" /><br>
 <img src="https://img.shields.io/badge/notion-%23000000.svg?&style=for-the-badge&logo=notion&logoColor=white" /><br>
+<br>
 <b>AI</b><br>
 <img src="https://img.shields.io/badge/claude-%23D97757.svg?&style=for-the-badge&logoColor=white" />
 <img src="https://img.shields.io/badge/chatgpt-%23412991.svg?&style=for-the-badge&logo=openai&logoColor=white" />
